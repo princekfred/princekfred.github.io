@@ -13,7 +13,7 @@
   --max: 1060px;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
   --serif: Georgia, "Times New Roman", serif;
-  --main-heading-size: clamp(32px, 5vw, 54px);
+  --main-heading-size: clamp(36px, 5vw, 54px);
 }
 :root[data-theme="light"] {
   --bg: #fbfaf7;
