@@ -130,6 +130,7 @@ h1, h2, h3 { text-wrap: balance; }
 /* Awards and research presentations */
 .record-section { padding-top: 48px; }
 .record-section + .record-section { padding-top: 58px; padding-bottom: 70px; }
+.record-section:last-child { padding-bottom: 70px; }
 .record-section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: 21px; }
 .record-section-heading h2 { margin: 0; font: 400 clamp(30px, 3.5vw, 39px)/1.2 var(--serif); letter-spacing: -.035em; }
 .record-section-heading span { color: var(--subtle); font-size: 12px; }
